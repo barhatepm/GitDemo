@@ -1,0 +1,18 @@
+git config --global user.name "barhatepm"
+git config --global user.email "barhate.p.m@gmail.com"
+
+git config --global color.ui auto
+
+Mandatory Commands:
+
+>> git init
+>> git remote add origin https://github.com/barhatepm/GitDemo.git
+
+git pull origin main 
+
+git status
+
+git add .
+git status
+git commit -m "Comit Message"
+git push 
