@@ -16,3 +16,12 @@ git add .
 git status
 git commit -m "Comit Message"
 git push 
+
+
+--separate branch : day1Branch
+
+git checkout -b "day1Branch"
+
+
+
+
